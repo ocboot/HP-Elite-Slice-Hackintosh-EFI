@@ -1,0 +1,37 @@
+{
+  "repo": "HP-Elite-Slice-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP Elite Slice",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Elite Slice (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "elite",
+    "slice"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/HP Elite Slice/HP Elite Slice Space-saving",
+      "slug": "hp-elite-slice-efi",
+      "title_en": "HP Elite Slice",
+      "folder": "HP-Elite-Slice",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP Elite Slice/HP Elite Slice G2 MS SRS Audio Ready",
+      "slug": "hp-elite-slice-g2-efi",
+      "title_en": "HP Elite Slice G2",
+      "folder": "HP-Elite-Slice-G2",
+      "version": "1.0.8"
+    }
+  ]
+}
