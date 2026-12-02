@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **HP Elite Slice** — [EFI Download](https://github.com/ocboot/HP-Elite-Slice-Hackintosh-EFI/releases/download/latest/HP-Elite-Slice-EFI.7z) · [Details](https://ocboot.com/hp-elite-slice-efi/)
-- **HP Elite Slice G2** — [EFI Download](https://github.com/ocboot/HP-Elite-Slice-Hackintosh-EFI/releases/download/latest/HP-Elite-Slice-G2-EFI.7z) · [Details](https://ocboot.com/hp-elite-slice-g2-efi/)
+- **HP Elite Slice** — [EFI Download](https://github.com/ocboot/HP-Elite-Slice-Hackintosh-EFI/releases/download/latest/HP-Elite-Slice-EFI.7z) · [Details](https://ocboot.com/hp-elite-slice-hackintosh-efi/)
+- **HP Elite Slice G2** — [EFI Download](https://github.com/ocboot/HP-Elite-Slice-Hackintosh-EFI/releases/download/latest/HP-Elite-Slice-G2-EFI.7z) · [Details](https://ocboot.com/hp-elite-slice-g2-hackintosh-efi/)
 
 ## Installation Guide
 
